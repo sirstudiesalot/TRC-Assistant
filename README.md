@@ -1,16 +1,14 @@
-# Travel Sales RAG
+# TRC Assistant
 
-Production-grade Retrieval-Augmented Generation chatbot for travel sales inquiries.
-100% free & self-hosted: Ollama (LLM) + ChromaDB (vectors) + Sentence-Transformers.
+RAG-based legal assistant for Polish immigration law (Act on Foreigners).
 
-## Quick Start
+## Stack
+FastAPI · Ollama (llama3.1:8b) · ChromaDB · sentence-transformers · Docker · Cloudflare Tunnel
 
-```bash
-cp .env.example .env         # edit API_KEY
-mkdir -p data/raw_pdfs && cp your-brochures.pdf data/raw_pdfs/
-
-# Ingest documents
-docker compose run --rm api python scripts/ingest_pdfs.py
-
-# Start everything
-docker compose up -d --build
+## Run
+1. `cp .env.example .env` — set a real API key
+2. Have Ollama running on the host: `ollama pull llama3.1:8b`
+3. `docker compose up -d --build`
+4. Ingest PDFs: put PDFs in `data/raw_pdfs/`, then
+   `docker compose run --rm api scripts/ingest_pdfs.py`
+5. Health: `GET /api/v1/health` · Chat: `POST /api/v1/chat` (header `X-API-Key`)
