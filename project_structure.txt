@@ -1,0 +1,80 @@
+================================================================================
+PROJECT STRUCTURE EXPORT
+Generated: 2026-09-03 15:43:53
+Project root: C:\Users\Tarang\PycharmProjects\TRC-Assistant
+================================================================================
+
+📁 TRC-Assistant/
+├── 📁 .idea/
+│   ├── 📁 inspectionProfiles/
+│   │   └── 📄 profiles_settings.xml (174B)
+│   ├── 📄 .gitignore (50B)
+│   ├── 📄 misc.xml (316B)
+│   ├── 📄 modules.xml (285B)
+│   ├── 📄 TRC-Assistant.iml (361B)
+│   └── 📄 workspace.xml (3.4KB)
+├── 📁 app/
+│   ├── 📁 api/
+│   │   ├── 📁 v1/
+│   │   │   ├── 📁 endpoints/
+│   │   │   │   ├── 📄 __init__.py (0B)
+│   │   │   │   ├── 📄 chat.py (627B)
+│   │   │   │   ├── 📄 health.py (766B)
+│   │   │   │   └── 📄 ingest.py (1.3KB)
+│   │   │   ├── 📁 schemas/
+│   │   │   │   ├── 📄 __init__.py (0B)
+│   │   │   │   ├── 📄 chat.py (463B)
+│   │   │   │   └── 📄 ingest.py (147B)
+│   │   │   └── 📄 __init__.py (0B)
+│   │   ├── 📄 __init__.py (0B)
+│   │   └── 📄 router.py (240B)
+│   ├── 📁 core/
+│   │   ├── 📄 __init__.py (0B)
+│   │   ├── 📄 logging.py (970B)
+│   │   ├── 📄 prompts.py (1.1KB)
+│   │   └── 📄 security.py (496B)
+│   ├── 📁 data/
+│   │   ├── 📁 processed/
+│   │   └── 📁 raw_pdfs/
+│   │       └── 📄 Act on Foreigners.pdf (1.6MB)
+│   ├── 📁 scripts/
+│   │   ├── 📄 evaluate_rag.py (1.7KB)
+│   │   └── 📄 ingest_pdfs.py (1.9KB)
+│   ├── 📁 services/
+│   │   ├── 📄 __init__.py (0B)
+│   │   ├── 📄 embeddings.py (561B)
+│   │   ├── 📄 pdf_loader.py (2.3KB)
+│   │   ├── 📄 rag_chain.py (2.4KB)
+│   │   └── 📄 vector_store.py (1.8KB)
+│   ├── 📁 tests/
+│   │   ├── 📁 integration/
+│   │   │   ├── 📄 __init__.py (0B)
+│   │   │   ├── 📄 test_api.py (1.2KB)
+│   │   │   └── 📄 test_rag_e2e.py (660B)
+│   │   ├── 📁 unit/
+│   │   │   ├── 📄 __init__.py (0B)
+│   │   │   ├── 📄 test_pdf_loader.py (608B)
+│   │   │   ├── 📄 test_prompts.py (335B)
+│   │   │   └── 📄 test_security.py (399B)
+│   │   ├── 📄 __init__.py (0B)
+│   │   └── 📄 conftest.py (710B)
+│   ├── 📄 __init__.py (0B)
+│   ├── 📄 config.py (925B)
+│   └── 📄 main.py (1.2KB)
+├── 📁 data/
+│   └── 📁 processed/
+├── 📄 .env (462B)
+├── 📄 .gitignore (193B)
+├── 📄 docker-compose.yml (882B)
+├── 📄 dockerfile (1.0KB)
+├── 📄 random.py (8.3KB)
+├── 📄 README.md (463B)
+└── 📄 requirements.txt (270B)
+
+================================================================================
+SUMMARY
+================================================================================
+📁 Directories: 18
+📄 Files: 47
+💾 Total size: 1.6MB
+================================================================================

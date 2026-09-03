@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/raw_pdfs/*
+!data/raw_pdfs/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.DS_Store
+data/
+*.pyc
