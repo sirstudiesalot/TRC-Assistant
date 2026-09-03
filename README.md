@@ -12,3 +12,6 @@ FastAPI · Ollama (llama3.1:8b) · ChromaDB · sentence-transformers · Docker �
 4. Ingest PDFs: put PDFs in `data/raw_pdfs/`, then
    `docker compose run --rm api scripts/ingest_pdfs.py`
 5. Health: `GET /api/v1/health` · Chat: `POST /api/v1/chat` (header `X-API-Key`)
+
+
+<img width="800" height="450" alt="2026-09-0321-32-30-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/cbed8387-d6ee-4e8f-af18-3014867ecfd4" />
