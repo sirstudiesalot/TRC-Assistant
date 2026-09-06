@@ -9,3 +9,7 @@ services:
     extra_hosts:
       - "host.docker.internal:host-gateway"   # needed for Linux later
     restart: unless-stopped
+
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - LLM_PROVIDER=${LLM_PROVIDER:-local}

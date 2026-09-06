@@ -22,8 +22,8 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="Travel Sales RAG",
-    description="Free, self-hosted RAG chatbot for travel sales inquiries",
+    title="TRC Assistant RAG",
+    description="Free, self-hosted RAG chatbot for TRC related questions.",
     version="1.0.0",
     lifespan=lifespan,
 )

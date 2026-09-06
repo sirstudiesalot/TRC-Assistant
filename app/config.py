@@ -9,6 +9,9 @@ class Settings(BaseSettings):
     ollama_base_url: str = "http://ollama:11434"
     ollama_model: str = "llama3.1:8b"
     llm_temperature: float = 0.2
+    gemini_api_key: str = ""
+    gemini_model: str = "gemini-3.6-flash"
+    llm_provider: str = "local"  # "local" | "gemini"
 
     # Embeddings / Vector store
     embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
