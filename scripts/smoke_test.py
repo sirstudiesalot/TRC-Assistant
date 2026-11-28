@@ -11,7 +11,7 @@ async def main():
         r = await chain.generate(q, [])
         print(f"\nQ: {q}")
         print(f"ENGINE:  {r.get('engine')}")
-        print(f"SOURCES: {[s['source'] s in r['sources']]}")
+        print(f"SOURCES: {[s['source'] for s in r['sources']]}")
         print(f"WER:  {r['answer'][:200]}")
 
 asyncio.run(main())
